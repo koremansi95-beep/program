@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>HTML First</h1>
+
+<article>
+  <h2>Welcome</h2>
+  <p>This page works without JavaScript.</p>
+</article>
+
+</body>
+</html>
